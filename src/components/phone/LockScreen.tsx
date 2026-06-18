@@ -31,33 +31,23 @@ export function LockScreen({ onUnlock }: { onUnlock: () => void }) {
     <div className="absolute inset-0 flex flex-col text-white">
       <StatusBar />
 
-      <div className="flex-1 flex flex-col items-center px-6 pt-8">
-        {/* Lock icon + date/time */}
-        <div className="text-center mb-4">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="mx-auto opacity-80"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
-        </div>
-        <div className="text-[15px] opacity-80">{caseData.device.date}</div>
-        <div className="text-[78px] font-light tracking-tight leading-none mt-1">{caseData.device.timeOnLock}</div>
+      <div className="flex-1 flex flex-col items-center px-6 pt-6">
+        {/* Lock icon */}
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" className="opacity-90 mb-3">
+          <path d="M12 2a5 5 0 00-5 5v3H6a2 2 0 00-2 2v9a2 2 0 002 2h12a2 2 0 002-2v-9a2 2 0 00-2-2h-1V7a5 5 0 00-5-5zm-3 8V7a3 3 0 016 0v3H9z"/>
+        </svg>
 
-        {/* Notifications preview */}
-        <div className="w-full mt-6 space-y-2 max-h-[180px] overflow-y-auto">
-          {caseData.notifications.map((n, i) => (
-            <div key={i} className="ios-blur rounded-2xl px-3.5 py-2.5 text-left">
-              <div className="flex justify-between items-center text-[11px] opacity-70">
-                <span className="font-semibold uppercase tracking-wide">{n.app}</span>
-                <span>{n.time}</span>
-              </div>
-              <div className="text-[14px] font-semibold mt-0.5">{n.from}</div>
-              <div className="text-[13px] opacity-90 truncate">{n.preview}</div>
-            </div>
-          ))}
+        {/* Date + time */}
+        <div className="text-[16px] font-medium opacity-95">{caseData.device.date}</div>
+        <div className="text-[88px] font-thin tracking-[-0.04em] leading-[0.95] mt-1" style={{ fontWeight: 200 }}>
+          {caseData.device.timeOnLock}
         </div>
 
         <div className="flex-1" />
 
         {/* PIN dots */}
-        <div className={`mb-3 ${error ? "shake" : ""}`}>
-          <div className="text-[13px] opacity-70 text-center mb-3">
+        <div className={`mb-4 ${error ? "shake" : ""}`}>
+          <div className="text-[14px] opacity-85 text-center mb-3 font-medium">
             {error ? <span style={{ color: "var(--ios-red)" }}>Código incorreto · tentativa {attempts}</span> : "Digite o código"}
           </div>
           <div className="flex gap-4 justify-center">
