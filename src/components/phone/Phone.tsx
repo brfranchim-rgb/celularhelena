@@ -20,8 +20,8 @@ export function Phone() {
   const back = () => setOpenApp(null);
 
   const badges: Partial<Record<AppId, number>> = {
-    messages: caseData.notifications.filter((n) => n.app === "Mensagens").length,
-    phone: caseData.notifications.filter((n) => n.app === "Telefone").length,
+    messages: caseData.messages.length,
+    phone: caseData.calls.filter((c) => c.type === "missed").length,
     mail: caseData.mails.length,
   };
 
