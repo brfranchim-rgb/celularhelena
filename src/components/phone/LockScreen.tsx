@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { caseData } from "@/data/case-helena";
+import { useBrasiliaTime } from "@/hooks/useBrasiliaTime";
 import { StatusBar } from "./StatusBar";
 
 export function LockScreen({ onUnlock }: { onUnlock: () => void }) {
+  const { time, date } = useBrasiliaTime();
   const [pin, setPin] = useState("");
   const [error, setError] = useState(false);
   const [attempts, setAttempts] = useState(0);
@@ -38,9 +40,9 @@ export function LockScreen({ onUnlock }: { onUnlock: () => void }) {
         </svg>
 
         {/* Date + time */}
-        <div className="text-[16px] font-medium opacity-95">{caseData.device.date}</div>
+        <div className="text-[16px] font-medium opacity-95">{date}</div>
         <div className="text-[88px] font-thin tracking-[-0.04em] leading-[0.95] mt-1" style={{ fontWeight: 200 }}>
-          {caseData.device.timeOnLock}
+          {time}
         </div>
 
         <div className="flex-1" />

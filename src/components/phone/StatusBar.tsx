@@ -1,10 +1,12 @@
+import { useBrasiliaTime } from "@/hooks/useBrasiliaTime";
 import { caseData } from "@/data/case-helena";
 
 export function StatusBar({ dark = false }: { dark?: boolean }) {
   const color = dark ? "text-white" : "text-white";
+  const { time } = useBrasiliaTime();
   return (
     <div className={`flex items-center justify-between px-7 pt-3 pb-1 text-[13px] font-semibold ${color}`}>
-      <span>{caseData.device.timeOnLock}</span>
+      <span>{time}</span>
       <div className="flex items-center gap-1.5">
         <span className="text-[11px]">{caseData.device.carrier}</span>
         {/* signal */}
