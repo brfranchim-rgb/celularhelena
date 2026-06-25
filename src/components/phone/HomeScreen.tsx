@@ -18,24 +18,24 @@ export function HomeScreen({ onOpen, badges }: { onOpen: (id: AppId) => void; ba
   return (
     <div className="absolute inset-0 flex flex-col text-white">
       <StatusBar />
-      <div className="flex-1 px-6 pt-6 grid grid-cols-4 gap-x-3 gap-y-6 content-start">
+      <div className="flex-1 px-4 pt-6 grid grid-cols-4 gap-x-2 gap-y-6 content-start">
         {APPS.map((app) => (
-          <button key={app.id} onClick={() => onOpen(app.id)} className="flex flex-col items-center gap-1.5 active:scale-95 transition-transform relative">
+          <button key={app.id} onClick={() => onOpen(app.id)} className="flex flex-col items-center gap-1.5 active:scale-95 transition-transform relative min-w-0">
             <div className="app-icon relative" style={{ background: app.bg }}>
               <span style={{ filter: app.id === "voice" ? "grayscale(0)" : "none" }}>{app.icon}</span>
               {badges?.[app.id] ? (
-                <span className="absolute -top-1 -right-1 min-w-[22px] h-[22px] rounded-full flex items-center justify-center text-[12px] font-semibold text-white px-1.5" style={{ background: "var(--ios-red)" }}>
+                <span className="absolute -top-1 -right-1 min-w-[20px] h-[20px] rounded-full flex items-center justify-center text-[11px] font-semibold text-white px-1.5" style={{ background: "var(--ios-red)" }}>
                   {badges[app.id]}
                 </span>
               ) : null}
             </div>
-            <span className="text-[11px] font-medium drop-shadow">{app.name}</span>
+            <span className="text-[11px] font-medium drop-shadow text-center leading-tight truncate w-full">{app.name}</span>
           </button>
         ))}
       </div>
       {/* Dock area + home indicator */}
-      <div className="pb-2">
-        <div className="mx-auto w-[120px] h-[5px] rounded-full bg-white/70 mb-2" />
+      <div className="pb-2 pt-2" style={{ paddingBottom: "max(0.5rem, env(safe-area-inset-bottom))" }}>
+        <div className="mx-auto w-[120px] h-[5px] rounded-full bg-white/70" />
       </div>
     </div>
   );
