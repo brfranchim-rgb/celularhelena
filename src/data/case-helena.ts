@@ -156,6 +156,12 @@ Cofre digital: ver bilhete na gaveta. NÃO escrever aqui.`,
     { date: "07/05", time: "10:00", title: "Vet Tomás", color: "var(--ios-purple)" },
   ],
 
+  uber: [
+    { date: "02/05 18:10", from: "Rua das Acácias, 120", to: "Arquivo Público Municipal", price: "R$ 18,40", driver: "Marcos R. · Onix prata" },
+    { date: "01/05 20:05", from: "Arquivo Público Municipal", to: "Rua das Acácias, 120", price: "R$ 21,90", driver: "Silvana P. · HB20 branco" },
+    { date: "29/04 08:45", from: "Rua das Acácias, 120", to: "Cartório 2º Ofício", price: "R$ 14,70", driver: "Jorge L. · Argo cinza" },
+  ],
 };
+
 
 export type CaseData = typeof caseData;
