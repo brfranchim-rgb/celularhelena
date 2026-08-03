@@ -9,8 +9,8 @@ import { PhotosApp } from "./apps/PhotosApp";
 import { NotesApp } from "./apps/NotesApp";
 import { SafariApp } from "./apps/SafariApp";
 import { CalendarApp } from "./apps/CalendarApp";
-import { VoiceMemosApp } from "./apps/VoiceMemosApp";
-import { MapsApp } from "./apps/MapsApp";
+import { UberApp } from "./apps/UberApp";
+
 import { caseData } from "@/data/case-helena";
 
 export function Phone() {
