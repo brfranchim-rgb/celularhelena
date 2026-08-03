@@ -22,7 +22,7 @@ export function HomeScreen({ onOpen, badges }: { onOpen: (id: AppId) => void; ba
         {APPS.map((app) => (
           <button key={app.id} onClick={() => onOpen(app.id)} className="flex flex-col items-center gap-1.5 active:scale-95 transition-transform relative min-w-0">
             <div className="app-icon relative" style={{ background: app.bg }}>
-              <span style={{ filter: app.id === "voice" ? "grayscale(0)" : "none" }}>{app.icon}</span>
+              <span className={app.id === "uber" ? "text-[15px] font-bold tracking-tight text-white" : undefined}>{app.icon}</span>
               {badges?.[app.id] ? (
                 <span className="absolute -top-1 -right-1 min-w-[20px] h-[20px] rounded-full flex items-center justify-center text-[11px] font-semibold text-white px-1.5" style={{ background: "var(--ios-red)" }}>
                   {badges[app.id]}
