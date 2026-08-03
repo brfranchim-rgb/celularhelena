@@ -9,10 +9,8 @@ export function PhotosApp({ onBack }: { onBack: () => void }) {
   if (photo) {
     return (
       <AppShell title="Fotos" onBack={() => setOpenId(null)} bg="#000">
-        <div className="flex flex-col items-center justify-center min-h-full p-6">
-          <div className="w-full aspect-square rounded-2xl flex items-center justify-center text-[120px]" style={{ background: photo.color }}>
-            {photo.emoji}
-          </div>
+        <div className="flex flex-col items-center justify-center min-h-full p-4">
+          <img src={photo.image} alt={photo.caption} className="w-full rounded-xl" />
           <div className="text-center mt-4 text-[14px] opacity-90">{photo.caption}</div>
         </div>
       </AppShell>
@@ -27,8 +25,8 @@ export function PhotosApp({ onBack }: { onBack: () => void }) {
       </div>
       <div className="grid grid-cols-3 gap-0.5 px-0.5">
         {caseData.photos.map((p) => (
-          <button key={p.id} onClick={() => setOpenId(p.id)} className="aspect-square flex items-center justify-center text-[40px] active:opacity-70" style={{ background: p.color }}>
-            {p.emoji}
+          <button key={p.id} onClick={() => setOpenId(p.id)} className="aspect-square active:opacity-70 overflow-hidden">
+            <img src={p.image} alt={p.caption} className="w-full h-full object-cover" />
           </button>
         ))}
       </div>

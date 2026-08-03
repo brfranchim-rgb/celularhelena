@@ -1,6 +1,6 @@
 import { StatusBar } from "./StatusBar";
 
-export type AppId = "messages" | "phone" | "mail" | "photos" | "notes" | "safari" | "calendar" | "voice" | "maps";
+export type AppId = "messages" | "phone" | "mail" | "photos" | "notes" | "safari" | "calendar" | "uber";
 
 const APPS: { id: AppId; name: string; icon: string; bg: string }[] = [
   { id: "messages", name: "Mensagens", icon: "💬", bg: "linear-gradient(180deg,#5bdc5a,#3aae3a)" },
@@ -10,9 +10,9 @@ const APPS: { id: AppId; name: string; icon: string; bg: string }[] = [
   { id: "photos", name: "Fotos", icon: "🌸", bg: "linear-gradient(135deg,#ffd166,#ff6a88,#a855f7,#3b82f6)" },
   { id: "notes", name: "Notas", icon: "📒", bg: "linear-gradient(180deg,#fff3a0,#f0c94a)" },
   { id: "calendar", name: "Calendário", icon: "📅", bg: "linear-gradient(180deg,#fff,#eaeaea)" },
-  { id: "voice", name: "Gravador", icon: "🎙️", bg: "linear-gradient(180deg,#2a2a2a,#000)" },
-  { id: "maps", name: "Mapas", icon: "🗺️", bg: "linear-gradient(180deg,#a3d977,#4d9b3a)" },
+  { id: "uber", name: "Uber", icon: "Uber", bg: "linear-gradient(180deg,#1a1a1a,#000)" },
 ];
+
 
 export function HomeScreen({ onOpen, badges }: { onOpen: (id: AppId) => void; badges?: Partial<Record<AppId, number>> }) {
   return (
@@ -22,7 +22,7 @@ export function HomeScreen({ onOpen, badges }: { onOpen: (id: AppId) => void; ba
         {APPS.map((app) => (
           <button key={app.id} onClick={() => onOpen(app.id)} className="flex flex-col items-center gap-1.5 active:scale-95 transition-transform relative min-w-0">
             <div className="app-icon relative" style={{ background: app.bg }}>
-              <span style={{ filter: app.id === "voice" ? "grayscale(0)" : "none" }}>{app.icon}</span>
+              <span className={app.id === "uber" ? "text-[15px] font-bold tracking-tight text-white" : undefined}>{app.icon}</span>
               {badges?.[app.id] ? (
                 <span className="absolute -top-1 -right-1 min-w-[20px] h-[20px] rounded-full flex items-center justify-center text-[11px] font-semibold text-white px-1.5" style={{ background: "var(--ios-red)" }}>
                   {badges[app.id]}

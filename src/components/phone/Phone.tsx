@@ -9,8 +9,8 @@ import { PhotosApp } from "./apps/PhotosApp";
 import { NotesApp } from "./apps/NotesApp";
 import { SafariApp } from "./apps/SafariApp";
 import { CalendarApp } from "./apps/CalendarApp";
-import { VoiceMemosApp } from "./apps/VoiceMemosApp";
-import { MapsApp } from "./apps/MapsApp";
+import { UberApp } from "./apps/UberApp";
+
 import { caseData } from "@/data/case-helena";
 
 export function Phone() {
@@ -39,8 +39,9 @@ export function Phone() {
           {openApp === "notes" && <NotesApp onBack={back} />}
           {openApp === "safari" && <SafariApp onBack={back} />}
           {openApp === "calendar" && <CalendarApp onBack={back} />}
-          {openApp === "voice" && <VoiceMemosApp onBack={back} />}
-          {openApp === "maps" && <MapsApp onBack={back} />}
+          {openApp === "uber" && <UberApp onBack={back} />}
+
+
         </>
       )}
     </PhoneFrame>
