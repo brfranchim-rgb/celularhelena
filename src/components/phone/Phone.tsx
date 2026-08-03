@@ -40,7 +40,7 @@ export function Phone() {
           {openApp === "safari" && <SafariApp onBack={back} />}
           {openApp === "calendar" && <CalendarApp onBack={back} />}
           {openApp === "voice" && <VoiceMemosApp onBack={back} />}
-          {openApp === "maps" && <MapsApp onBack={back} />}
+
         </>
       )}
     </PhoneFrame>
