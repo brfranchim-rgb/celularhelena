@@ -115,13 +115,6 @@ Secretária de Administração`,
 
   notes: [
     {
-      title: "Senhas",
-      time: "12/04 08:00",
-      body: `Wi-Fi casa: helena1981
-E-mail backup: arquivohelena@proton.me
-Cofre digital: ver bilhete na gaveta. NÃO escrever aqui.`,
-    },
-    {
       title: "Não serei substituída",
       time: "28/04 21:14",
       body: `Não serei substituída por uma IA e documentos digitalizados`,
