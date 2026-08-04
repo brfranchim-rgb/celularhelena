@@ -48,6 +48,7 @@ export const caseData = {
         { from: "them", text: "Oi querida, tudo bem?", time: "02/05 16:40" },
         { from: "them", text: "Você teria um pouquinho de ração pra me emprestar? A do meu Mingau acabou agora e a pet shop já fechou 😩", time: "02/05 16:41" },
         { from: "them", text: "Amanhã cedo te devolvo, prometo!", time: "02/05 16:42" },
+        { from: "me", text: "Claro minha amiga, pode vir pegar. Eu queria mesmo conversar com você, sei que vai parecer estranho o que eu vou dizer, mas… se algo acontecer comigo cuida do Thomás tá bem.", time: "02/05 16:55" },
       ],
     },
     {
@@ -58,8 +59,8 @@ export const caseData = {
         { from: "them", text: "Helena, preciso te ver.", time: "01/05 19:10" },
         { from: "them", text: "Hoje. Pessoalmente.", time: "01/05 19:11" },
         { from: "them", text: "Não dá pra falar por telefone.", time: "01/05 19:12" },
-        { from: "me", text: "Tá tudo bem, Hélio?", time: "01/05 19:30" },
         { from: "them", text: "Me avisa onde e que horas.", time: "01/05 19:31" },
+        { from: "me", text: "PELA ÚLTIMA VEZ ME ESQUECE HÉLIO, JÁ TEM ANOS QUE NÃO TEMOS MAIS NADA, EU VOU NA POLÍCIA SE VOCÊ NÃO PARAR DE ME PERSEGUIR", time: "01/05 19:48" },
       ],
     },
     {
@@ -68,6 +69,7 @@ export const caseData = {
       tag: "sem identificação",
       thread: [
         { from: "them", text: "PARE AGORA DE BRINCAR DE SHERLOCK HOLMES, VOCÊ NÃO TEM IDEIA DE QUANTOS MILHÕES ESTÁ EM JOGO… É O ÚLTIMO AVISO!", time: "30/04 23:47" },
+        { from: "me", text: "Estou fazendo um dossiê que irei enviar para um amigo de confiança publicar tudo que eu descobri, não tenho medo de vocês… Nova Aurora não tem dono!", time: "01/05 00:12" },
       ],
     },
     {
@@ -80,10 +82,11 @@ export const caseData = {
         { from: "them", text: "O que está enterrado nesses arquivos não é só papel. São nomes que ninguém ousa pronunciar.", time: "20/04 14:25" },
         { from: "me", text: "Adriana, me conta o que você viu.", time: "20/04 14:30" },
         { from: "them", text: "Não por aqui. E não me procura mais. Por você. Por mim.", time: "20/04 14:32" },
-        { from: "them", text: "Se um dia o silêncio for mais alto que o medo, você vai entender.", time: "20/04 14:40" },
+        { from: "me", text: "Eu irei desmascarar todos eles!", time: "20/04 14:45" },
       ],
     },
   ],
+
 
   calls: [
     { name: "Hélio Barreto", type: "missed" as const, count: 50, time: "Hoje" },
@@ -159,6 +162,7 @@ Cofre digital: ver bilhete na gaveta. NÃO escrever aqui.`,
   uber: [
     { date: "02/05 18:10", from: "Rua das Acácias, 120", to: "Arquivo Público Municipal", price: "R$ 18,40", driver: "Marcos R. · Onix prata" },
     { date: "01/05 20:05", from: "Arquivo Público Municipal", to: "Rua das Acácias, 120", price: "R$ 21,90", driver: "Silvana P. · HB20 branco" },
+    { date: "01/05 21:40", from: "Rua das Acácias, 120", to: "Área central, esquina com São Vicente", price: "R$ 16,50", driver: "Ricardo M. · Voyage preto" },
     { date: "29/04 08:45", from: "Rua das Acácias, 120", to: "Cartório 2º Ofício", price: "R$ 14,70", driver: "Jorge L. · Argo cinza" },
   ],
 };
