@@ -1,5 +1,6 @@
 // Caso 33 — Helena Gomes. Conteúdo do celular simulado.
 import auroraGarden from "@/assets/aurora-garden.png.asset.json";
+import helenaThomas from "@/assets/helena-thomas.jpg.asset.json";
 
 // Estruturado pra fácil migração futura para banco de dados (plataforma multi-caso).
 
@@ -150,6 +151,7 @@ Cofre digital: ver bilhete na gaveta. NÃO escrever aqui.`,
 
   photos: [
     { id: "1", caption: "Panfleto Aurora Garden (recebido na portaria)", image: auroraGarden.url },
+    { id: "2", caption: "Eu e o Thomás em casa", image: helenaThomas.url },
   ],
 
   calendar: [
