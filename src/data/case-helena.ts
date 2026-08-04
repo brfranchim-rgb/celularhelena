@@ -1,5 +1,6 @@
 // Caso 33 — Helena Gomes. Conteúdo do celular simulado.
 import auroraGarden from "@/assets/aurora-garden.png.asset.json";
+import helenaThomas from "@/assets/helena-thomas.jpg.asset.json";
 
 // Estruturado pra fácil migração futura para banco de dados (plataforma multi-caso).
 
