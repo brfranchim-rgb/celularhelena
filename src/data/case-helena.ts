@@ -155,10 +155,10 @@ Secretária de Administração`,
   ],
 
   uber: [
-    { date: "02/05 18:10", from: "Rua das Acácias, 120", to: "Arquivo Público Municipal", price: "R$ 18,40", driver: "Marcos R. · Onix prata" },
-    { date: "01/05 20:05", from: "Arquivo Público Municipal", to: "Rua das Acácias, 120", price: "R$ 21,90", driver: "Silvana P. · HB20 branco" },
-    { date: "01/05 21:40", from: "Rua das Acácias, 120", to: "Área central, esquina com São Vicente", price: "R$ 16,50", driver: "Ricardo M. · Voyage preto" },
-    { date: "29/04 08:45", from: "Rua das Acácias, 120", to: "Cartório 2º Ofício", price: "R$ 14,70", driver: "Jorge L. · Argo cinza" },
+    { date: "02/05 18:10", from: "Rua das Cerejeiras, 118", to: "Arquivo Público Municipal", price: "R$ 18,40", driver: "Marcos R. · Onix prata" },
+    { date: "01/05 20:05", from: "Arquivo Público Municipal", to: "Rua das Cerejeiras, 118", price: "R$ 21,90", driver: "Silvana P. · HB20 branco" },
+    { date: "01/05 21:40", from: "Rua das Cerejeiras, 118", to: "Área central, esquina com São Vicente", price: "R$ 16,50", driver: "Ricardo M. · Voyage preto" },
+    { date: "29/04 08:45", from: "Rua das Cerejeiras, 118", to: "Cartório 2º Ofício", price: "R$ 14,70", driver: "Jorge L. · Argo cinza" },
   ],
 };
 
