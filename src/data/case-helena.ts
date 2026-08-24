@@ -90,10 +90,10 @@ export const caseData = {
 
 
   calls: [
-    { name: "Hélio Barreto", type: "missed" as const, count: 50, time: "Hoje" },
-    { name: "Luciana Prado", type: "incoming" as const, time: "Hoje 17:20", duration: "15 min" },
-    { name: "Arnaldo Silva (Vereador)", type: "incoming" as const, time: "Ontem 20:30", duration: "12 seg" },
-    { name: "Desconhecido", type: "missed" as const, time: "Ontem 18:14" },
+    { name: "Hélio Barreto", type: "missed" as const, count: 50, time: "02/05 19:50" },
+    { name: "Luciana Prado", type: "incoming" as const, time: "02/05 17:20", duration: "15 min" },
+    { name: "Arnaldo Silva (Vereador)", type: "incoming" as const, time: "01/05 20:30", duration: "12 seg" },
+    { name: "Desconhecido", type: "missed" as const, time: "01/05 18:14" },
     { name: "Adriana Lopes", type: "outgoing" as const, time: "30/04 16:02", duration: "8 min" },
   ],
 
