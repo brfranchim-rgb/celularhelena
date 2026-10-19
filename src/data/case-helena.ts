@@ -47,7 +47,7 @@ export const caseData = {
       tag: "apto 202",
       thread: [
         { from: "them", text: "Oi querida, tudo bem?", time: "02/05 16:40" },
-        { from: "them", text: "Você teria um pouquinho de ração pra me emprestar? A do meu Mingau acabou agora e a pet shop já fechou 😩", time: "02/05 16:41" },
+        { from: "them", text: "Você teria um pouquinho de ração pra me emprestar? A do meu Mingau acabou", time: "02/05 16:41" },
         { from: "them", text: "Amanhã cedo te devolvo, prometo!", time: "02/05 16:42" },
         { from: "me", text: "Claro minha amiga, pode vir pegar. Eu queria mesmo conversar com você, sei que vai parecer estranho o que eu vou dizer, mas… se algo acontecer comigo cuida do Thomás tá bem.", time: "02/05 16:55" },
       ],
