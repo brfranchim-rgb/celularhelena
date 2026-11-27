@@ -11,26 +11,29 @@ import { SafariApp } from "./apps/SafariApp";
 import { CalendarApp } from "./apps/CalendarApp";
 import { UberApp } from "./apps/UberApp";
 
-import { caseData } from "@/data/case-helena";
+import { CaseProvider } from "./CaseContext";
+import type { CaseContent } from "@/lib/case-api";
 
 export function Phone() {
-  const [unlocked, setUnlocked] = useState(false);
+  const [caseData, setCaseData] = useState<CaseContent | null>(null);
   const [openApp, setOpenApp] = useState<AppId | null>(null);
 
   const back = () => setOpenApp(null);
 
-  const badges: Partial<Record<AppId, number>> = {
-    messages: caseData.messages.length,
-    phone: caseData.calls.filter((c) => c.type === "missed").length,
-    mail: caseData.mails.length,
-  };
+  const badges: Partial<Record<AppId, number>> = caseData
+    ? {
+        messages: caseData.messages.length,
+        phone: caseData.calls.filter((c) => c.type === "missed").length,
+        mail: caseData.mails.length,
+      }
+    : {};
 
   return (
     <PhoneFrame>
-      {!unlocked ? (
-        <LockScreen onUnlock={() => setUnlocked(true)} />
+      {!caseData ? (
+        <LockScreen onUnlock={setCaseData} />
       ) : (
-        <>
+        <CaseProvider value={caseData}>
           <HomeScreen onOpen={setOpenApp} badges={badges} />
           {openApp === "messages" && <MessagesApp onBack={back} />}
           {openApp === "phone" && <PhoneApp onBack={back} />}
@@ -40,9 +43,7 @@ export function Phone() {
           {openApp === "safari" && <SafariApp onBack={back} />}
           {openApp === "calendar" && <CalendarApp onBack={back} />}
           {openApp === "uber" && <UberApp onBack={back} />}
-
-
-        </>
+        </CaseProvider>
       )}
     </PhoneFrame>
   );

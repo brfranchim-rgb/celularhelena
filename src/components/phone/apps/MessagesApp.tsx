@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { AppShell } from "../AppShell";
-import { caseData } from "@/data/case-helena";
+import { useCase } from "../CaseContext";
 
 export function MessagesApp({ onBack }: { onBack: () => void }) {
+  const caseData = useCase();
   const [openId, setOpenId] = useState<string | null>(null);
   const chat = caseData.messages.find((m) => m.id === openId);
 

@@ -1,7 +1,8 @@
 import { AppShell } from "../AppShell";
-import { caseData } from "@/data/case-helena";
+import { useCase } from "../CaseContext";
 
 export function PhoneApp({ onBack }: { onBack: () => void }) {
+  const caseData = useCase();
   return (
     <AppShell title="Telefone" onBack={onBack}>
       <div className="px-5 pt-2 pb-3">

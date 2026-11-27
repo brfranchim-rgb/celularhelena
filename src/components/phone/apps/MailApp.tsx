@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { AppShell } from "../AppShell";
-import { caseData } from "@/data/case-helena";
+import { useCase } from "../CaseContext";
 
 export function MailApp({ onBack }: { onBack: () => void }) {
+  const caseData = useCase();
   const [openIdx, setOpenIdx] = useState<number | null>(null);
 
   if (openIdx !== null) {

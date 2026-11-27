@@ -1,33 +1,42 @@
 import { useState } from "react";
-import { caseData } from "@/data/case-helena";
+import { unlockPhone, type CaseContent } from "@/lib/case-api";
 import { useBrasiliaTime } from "@/hooks/useBrasiliaTime";
 import { StatusBar } from "./StatusBar";
 
-export function LockScreen({ onUnlock }: { onUnlock: () => void }) {
+export function LockScreen({ onUnlock }: { onUnlock: (content: CaseContent) => void }) {
   const { time, date } = useBrasiliaTime();
   const [pin, setPin] = useState("");
   const [error, setError] = useState(false);
   const [attempts, setAttempts] = useState(0);
+  const [checking, setChecking] = useState(false);
 
   const push = (d: string) => {
-    if (pin.length >= 4) return;
+    if (checking || pin.length >= 4) return;
     const next = pin + d;
     setPin(next);
     setError(false);
     if (next.length === 4) {
-      setTimeout(() => {
-        if (next === caseData.unlock.pin) {
-          onUnlock();
-        } else {
+      setChecking(true);
+      // O código é conferido no servidor — ele não existe no navegador.
+      unlockPhone({ data: { pin: next } })
+        .then((res) => {
+          if (res.ok) {
+            onUnlock(res.content);
+          } else {
+            setError(true);
+            setAttempts((a) => a + 1);
+            setTimeout(() => setPin(""), 600);
+          }
+        })
+        .catch(() => {
           setError(true);
-          setAttempts((a) => a + 1);
           setTimeout(() => setPin(""), 600);
-        }
-      }, 150);
+        })
+        .finally(() => setChecking(false));
     }
   };
 
-  const del = () => setPin((p) => p.slice(0, -1));
+  const del = () => { if (!checking) setPin((p) => p.slice(0, -1)); };
 
   return (
     <div className="absolute inset-0 flex flex-col text-white">

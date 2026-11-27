@@ -1,6 +1,14 @@
 // Caso 33 — Helena Gomes. Conteúdo do celular simulado.
-import auroraGarden from "@/assets/aurora-garden.png";
-import helenaThomas from "@/assets/helena-thomas.jpg";
+//
+// ⚠️ SOMENTE SERVIDOR: este arquivo só pode ser importado por src/lib/case-api.ts.
+// Nunca importe ele em componentes — senão o código e as pistas voltam a ficar
+// visíveis no navegador. Os componentes recebem o conteúdo via useCase().
+//
+// As imagens ficam em public/m/<pasta-secreta>/ — o endereço só é revelado
+// depois que o jogador acerta o código.
+const MEDIA = "/m/70b0e29ea73aba34173a1dde";
+const auroraGarden = `${MEDIA}/aurora-garden.png`;
+const helenaThomas = `${MEDIA}/helena-thomas.jpg`;
 
 // Estruturado pra fácil migração futura para banco de dados (plataforma multi-caso).
 

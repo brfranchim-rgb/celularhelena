@@ -1,7 +1,8 @@
 import { AppShell } from "../AppShell";
-import { caseData } from "@/data/case-helena";
+import { useCase } from "../CaseContext";
 
 export function CalendarApp({ onBack }: { onBack: () => void }) {
+  const caseData = useCase();
   return (
     <AppShell title="Calendário" onBack={onBack} bg="#1c1c1e">
       <div className="px-5 pt-2 pb-3">
