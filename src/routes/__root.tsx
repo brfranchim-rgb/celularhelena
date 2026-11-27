@@ -83,16 +83,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#000000" },
       { title: "Lovable App" },
       { name: "description", content: "Interactive Case Files delivers immersive, at-home investigative experiences with physical case materials and digital simulations." },
-      { name: "author", content: "Lovable" },
       { property: "og:title", content: "Lovable App" },
       { property: "og:description", content: "Interactive Case Files delivers immersive, at-home investigative experiences with physical case materials and digital simulations." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
       { name: "twitter:title", content: "Lovable App" },
       { name: "twitter:description", content: "Interactive Case Files delivers immersive, at-home investigative experiences with physical case materials and digital simulations." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d3a435b8-dddc-405a-bf0b-be03cfacfef2/id-preview-d275a3a8--a8e0b092-797d-425e-b0db-249f850fb238.lovable.app-1781783362035.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d3a435b8-dddc-405a-bf0b-be03cfacfef2/id-preview-d275a3a8--a8e0b092-797d-425e-b0db-249f850fb238.lovable.app-1781783362035.png" },
     ],
     links: [
       {
