@@ -73,7 +73,7 @@ export function LockScreen({ onUnlock }: { onUnlock: () => void }) {
           </button>
         </div>
 
-        <div className="text-[11px] opacity-50 pb-3 shrink-0" style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}>dica: {caseData.unlock.hint}</div>
+        <div className="text-[11px] opacity-50 pb-3 shrink-0" style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}></div>
       </div>
     </div>
   );
