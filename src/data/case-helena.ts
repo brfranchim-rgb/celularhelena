@@ -140,7 +140,7 @@ Secretária de Administração`,
   ],
 
   browserHistory: [
-    { time: "02/05 19:20", title: "Aurora Garden — condomínio de alto padrão (site oficial)", url: "https://luxo-aconchego-site.lovable.app/" },
+    { time: "02/05 19:20", title: "Aurora Garden — condomínio de alto padrão (site oficial)", url: "https://luxo-aconchego-site.vercel.app/" },
     { time: "02/05 19:05", title: "Como reconhecer ameaças veladas — Psicologia Forense" },
     { time: "02/05 18:32", title: "Aurora Garden lançamento — valor m²" },
     { time: "02/05 17:12", title: "Lei de acesso à informação — prazo arquivos públicos" },
