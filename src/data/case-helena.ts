@@ -37,7 +37,6 @@ export const caseData = {
   },
   unlock: {
     pin: "0317",
-    hint: "4 dígitos · anotações dela",
   },
   device: {
     carrier: "Vivo",
